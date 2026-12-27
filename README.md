@@ -1,5 +1,7 @@
 # MKP - Model Kontext Protocol Server for Kubernetes
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-stackloklabs-mkp-7320f626/badge.svg)](https://www.tensorblock.co/mcp/servers/github-stackloklabs-mkp-7320f626)
+
 <p align="center">
   <img src="docs/assets/mkp-logo.png" width="400" alt="MKP Logo">
 </p>
